@@ -1,3 +1,4 @@
+# 2.0
 - Use only raft for all CFT consensus scenario
 - new lifecycle chaincode
 - admin-service is removed from fabric-sdk-node
