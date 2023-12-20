@@ -1,0 +1,1 @@
+A connection profile is normally created by an administrator who understands the network topology.
